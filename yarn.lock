@@ -1201,10 +1201,10 @@
   dependencies:
     "@oclif/core" "^5.1.9"
 
-"@oclif/plugin-not-found@^4.0.5":
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.7.tgz#be33f343be61044d759283dc01f747cfa6efe335"
-  integrity sha512-i1SKG/rnCx/uy2YYzo3mthouiV5sFC+LXbudwRbjDgHEY87uSGPQG02kRYuge5s5XDmn0c8FOqzu6IVbx1aV5w==
+"@oclif/plugin-not-found@^4.0.7":
+  version "4.0.9"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.9.tgz#5ddf8d2f657f77b6437031fe0a826150fe7391ec"
+  integrity sha512-xjZ9QBzhAkgxqgB0dc0uYbBXU/eu9mRDXZH6Ya/kgOAXClUOAC+s42fJbLZnfmPKxMZTWLP9YPcM9Q7pzLFLGg==
   dependencies:
     "@inquirer/prompts" "^7.10.1"
     "@oclif/core" "^5.1.9"
@@ -5471,10 +5471,10 @@ object.values@^1.1.7:
     define-properties "^1.2.0"
     es-abstract "^1.22.1"
 
-oclif@^6.0.15:
-  version "6.0.15"
-  resolved "https://registry.yarnpkg.com/oclif/-/oclif-6.0.15.tgz#daabc0fe9352aff301bbef6591b5f846fa539e57"
-  integrity sha512-QT20PMJuFENBIrwSwfNS7q1kIg30vLWcClbA94+wjnzF4dEfnRMDhVHatG6l4jACdArmE24+KEVfxPgG/xZIvg==
+oclif@^6.0.20:
+  version "6.0.20"
+  resolved "https://registry.yarnpkg.com/oclif/-/oclif-6.0.20.tgz#22311c22b5c6164c602966bb9d386db9bc03f6cc"
+  integrity sha512-T+LeoqAkydLR0P2GkBede7FIPvv7/ZkCtGpVX2gM+yNQh2xHUqm1cHhNiGyGzkVBO3a8vRgSY6DUqcGJdvPKbQ==
   dependencies:
     "@aws-sdk/client-cloudfront" "^3.1155.0"
     "@aws-sdk/client-s3" "^3.1154.0"
@@ -5483,7 +5483,7 @@ oclif@^6.0.15:
     "@inquirer/select" "^2.5.0"
     "@oclif/core" "^5.0.0"
     "@oclif/plugin-help" "^7.0.4"
-    "@oclif/plugin-not-found" "^4.0.5"
+    "@oclif/plugin-not-found" "^4.0.7"
     "@oclif/plugin-warn-if-update-available" "^4.0.4"
     ansis "^3.16.0"
     async-retry "^1.3.3"
