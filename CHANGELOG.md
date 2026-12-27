@@ -1,3 +1,10 @@
+## [2.9.175](https://github.com/jayree/sfdx-autocomplete-plugin/compare/v2.9.174...2.9.175) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 3.14.1 to 3.15.3 ([#1351](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1351)) ([7db18c4](https://github.com/jayree/sfdx-autocomplete-plugin/commit/7db18c421c6b74d053b632f18bbabed8ea162525))
+
 ## [2.9.174](https://github.com/jayree/sfdx-autocomplete-plugin/compare/v2.9.173...v2.9.174) (2026-10-30)
 
 
