@@ -1,3 +1,10 @@
+## [2.9.176](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.175...2.9.176) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1331](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1331)) ([a4c5309](https://github.com/jayree/sfdx-autocomplete-plugin/commit/a4c53097add8cfdf9e302d68738d9db012fcc852))
+
 ## [2.9.175](https://github.com/jayree/sfdx-autocomplete-plugin/compare/v2.9.174...2.9.175) (2026-12-27)
 
 
