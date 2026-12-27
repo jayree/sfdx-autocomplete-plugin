@@ -32,7 +32,6 @@ export default class Script extends AutocompleteBase {
     return `\n# ${this.config.bin} autocomplete setup\n`;
   }
 
-  // eslint-disable-next-line @typescript-eslint/require-await
   public async run(): Promise<void> {
     const { args } = await this.parse(Script);
     const shell: string = args.shell;

@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/* eslint-disable no-await-in-loop */
 // eslint-disable-next-line camelcase
 import child_process from 'node:child_process';
 import path from 'node:path';
@@ -132,7 +133,6 @@ bindkey "^I" expand-or-complete-with-dots`;
     return path.join(this.autocompleteCacheDir, `${this.cliBin}.fish`);
   }
 
-  // eslint-disable-next-line class-methods-use-this
   private get fishCompletionFunctionPath(): string {
     // dynamically load path to completions file
     // eslint-disable-next-line camelcase
@@ -140,7 +140,6 @@ bindkey "^I" expand-or-complete-with-dots`;
     return `${dir}/${this.cliBin}.fish`;
   }
 
-  // eslint-disable-next-line class-methods-use-this
   private get skipEllipsis(): boolean {
     return process.env[`${this.cliBinEnvVar}_AC_ZSH_SKIP_ELLIPSIS`] === '1';
   }
@@ -353,7 +352,6 @@ ${flagscompletions}
     return `# no flags for ${id}`;
   }
 
-  // eslint-disable-next-line class-methods-use-this
   public genZshAllCmdsListSetter(cmdsWithDesc: string[]): string {
     return `
 _${this.cliBin}_set_all_commands_list () {
@@ -410,7 +408,7 @@ ${cmdsWithDesc.join('\n')}
           await fs.unlink(this.fishCompletionFunctionPath);
           await fs.symlink(this.fishSetupScriptPath, this.fishCompletionFunctionPath);
         }
-      } catch (error) {
+      } catch {
         await fs.symlink(this.fishSetupScriptPath, this.fishCompletionFunctionPath);
       }
     }
@@ -438,7 +436,7 @@ function  __fish_${cliBin}_using_command
   return 1
 end`);
 
-    for await (const command of this.commands) {
+    for (const command of this.commands) {
       completions.push(
         `complete -f -c ${cliBin} -n '__fish_${cliBin}_needs_command' -a ${command.id} -d "${
           command.description?.split('\n')[0] as string
@@ -449,7 +447,7 @@ end`);
       } = command.flags || {};
       const fl = Object.keys(flags).filter((flag) => flags[flag] && !flags[flag].hidden);
 
-      for await (const flag of fl) {
+      for (const flag of fl) {
         const f = flags[flag];
         const shortFlag = f.char ? `-s ${f.char}` : '';
         const description = `-d "${sanitizeDescription(f.summary ?? f.description)}"`;

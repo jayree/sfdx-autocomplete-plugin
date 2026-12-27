@@ -193,7 +193,6 @@ describe('zsh completion with spaces', () => {
 
   before(async () => {
     await config.load();
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
     config.plugins = new Map().set(pluginA.name, pluginA);
     config.pjson.oclif.plugins = ['@My/pluginb'];
     config.pjson.dependencies = { '@My/pluginb': '0.0.0' };
