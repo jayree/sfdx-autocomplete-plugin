@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-/* eslint-disable no-underscore-dangle */
+/* eslint-disable no-await-in-loop */
 import util from 'node:util';
 import { Config, Interfaces, Command } from '@oclif/core';
 import { CompletionLookup } from '../completions.js';
@@ -104,7 +104,7 @@ export default class ZshCompWithSpaces {
     const mainArgsCaseBlock = async (): Promise<string> => {
       let caseBlock = '';
 
-      for await (const arg of firstArgs) {
+      for (const arg of firstArgs) {
         if (this.coTopics.includes(arg.id)) {
           // coTopics already have a completion function.
           caseBlock += `\n        ${arg.id})\n          _arguments -C "*::arg:->args"\n          _${bin}_${arg.id}\n          ;;`;
@@ -135,7 +135,7 @@ export default class ZshCompWithSpaces {
     flags += '\n    --version"[Show version]"\n  ';
 
     let zshTopicsComp = '';
-    for await (const t of this.topics) {
+    for (const t of this.topics) {
       zshTopicsComp += `\n${await this.genZshTopicCompFun(bin, t.name)}`;
     }
 
@@ -176,7 +176,7 @@ _${bin}
 
     const argumentsArray: string[] = [];
 
-    for await (const flagName of flagNames) {
+    for (const flagName of flagNames) {
       const f = flags?.[flagName] as Command.Flag.Cached;
 
       // skip hidden flags
@@ -295,7 +295,7 @@ _${bin}
         );
       });
 
-    for await (const c of this.commands.filter(
+    for (const c of this.commands.filter(
       // eslint-disable-next-line @typescript-eslint/no-shadow
       (c) => c.id.startsWith(id + ':') && c.id.split(':').length === depth + 1,
     )) {
@@ -343,7 +343,6 @@ _${bin}
     return util.format(topicCompFunc, flags, this.genZshValuesBlock(subArgs), argsBlock);
   }
 
-  // eslint-disable-next-line @typescript-eslint/member-ordering
   private getCoTopics(): string[] {
     const coTopics: string[] = [];
 

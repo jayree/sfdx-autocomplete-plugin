@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/* eslint-disable no-await-in-loop */
 import { StateAggregator } from '@salesforce/core';
 import { Org } from '@salesforce/core';
 
@@ -35,11 +36,11 @@ export class CompletionLookup {
       const info = await StateAggregator.create();
       const aliases = info.aliases.getAll();
       const activeAliasOrUsername: string[] = [];
-      for await (const aliasOrUsername of [...Object.keys(aliases), ...new Set(Object.values(aliases))]) {
+      for (const aliasOrUsername of [...Object.keys(aliases), ...new Set(Object.values(aliases))]) {
         try {
           await (await Org.create({ aliasOrUsername })).refreshAuth();
           activeAliasOrUsername.push(aliasOrUsername as string);
-        } catch (error) {
+        } catch {
           /* empty */
         }
       }

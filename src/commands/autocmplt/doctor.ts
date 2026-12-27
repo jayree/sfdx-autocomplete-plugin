@@ -56,7 +56,6 @@ export default class Doctor extends AutocompleteBase {
     });
 
     // plugin version
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
     const pjson = (await fs.readJson(resolve(__dirname, '..', '..', '..', 'package.json'))) as PJSON;
     data.push({
       name: 'plugin version',

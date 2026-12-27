@@ -18,19 +18,26 @@
     "@oclif/plugin-command-snapshot": "^6.0.7",
     "@oclif/plugin-help": "^7.0.6",
     "@oclif/test": "^4.2.0",
-    "@salesforce/dev-scripts": "^11.0.4",
+    "@salesforce/dev-scripts": "^15.0.1",
+    "@types/chai": "^4.3.17",
     "@types/debug": "^4.1.13",
     "@types/fs-extra": "^11.0.4",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26",
+    "@types/sinon": "^10.0.20",
+    "@typescript/native": "npm:typescript@^7.0.2",
     "c8": "^12.0.0",
-    "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-sf-plugin": "^1.20.33",
+    "eslint": "^10.15.0",
+    "eslint-config-salesforce-typescript": "^7.0.9",
+    "eslint-plugin-sf-plugin": "^3.0.4",
+    "husky": "^9.1.7",
     "is-ci": "^4.1.0",
     "oclif": "^6.0.15",
     "patch-package": "^8.0.1",
     "prettier": "^3.9.10",
     "pretty-quick": "^4.2.2",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "tsx": "^4.23.15",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "engines": {
     "node": ">=16.0.0"
@@ -110,7 +117,7 @@
       ]
     },
     "compile": {
-      "command": "tsc --build --pretty",
+      "command": "tsc -p . --pretty --incremental",
       "files": [
         "src/**/*.ts",
         "**/tsconfig.json",
@@ -134,11 +141,12 @@
       "output": []
     },
     "lint": {
-      "command": "eslint --color --cache --cache-location .eslintcache .",
+      "command": "eslint src test --color --cache --cache-location .eslintcache",
       "files": [
         "src/**/*.ts",
         "test/**/*.ts",
         "messages/**",
+        "**/eslint.config.*",
         "**/.eslint*",
         "**/tsconfig.json"
       ],
@@ -162,7 +170,7 @@
       "output": []
     },
     "test:deprecation-policy": {
-      "command": "node --loader ts-node/esm --no-warnings=ExperimentalWarning \"./bin/dev.js\" snapshot:compare",
+      "command": "node \"./bin/dev.js\" snapshot:compare",
       "files": [
         "src/**/*.ts"
       ],
@@ -172,7 +180,7 @@
       ]
     },
     "test:json-schema": {
-      "command": "node --loader ts-node/esm --no-warnings=ExperimentalWarning \"./bin/dev.js\" schema:compare",
+      "command": "node \"./bin/dev.js\" schema:compare",
       "files": [
         "src/**/*.ts",
         "schemas"

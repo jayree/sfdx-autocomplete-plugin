@@ -71,7 +71,6 @@ describe('Create', () => {
       cmd = new Create([], config);
       plugin = new Plugin({ isRoot: true, root });
       const plugins = new Map().set(plugin.name, plugin);
-      // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
       cmd.config.plugins = plugins;
       await plugin.load();
       plugin.manifest = await readJson(resolve(__dirname, '../../../test/test.oclif.manifest.json'));
@@ -80,7 +79,7 @@ describe('Create', () => {
         load: async (): Promise<Command.Class> => plugin.findCommand(id, { must: true }) as unknown as Command.Class,
       })) as Command.Loadable[];
 
-      klass = plugin.commands[1] as unknown as Command.Cached;
+      klass = plugin.commands[1];
     });
 
     it('file paths', () => {

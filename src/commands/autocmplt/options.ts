@@ -95,7 +95,6 @@ export default class Options extends AutocompleteBase {
     let flagName: string;
 
     argv.filter((wild) => {
-      // eslint-disable-next-line @typescript-eslint/prefer-regexp-exec
       if (wild.match(/^-(-)?/)) {
         // we're a flag
         argIsFlag = true;
@@ -151,9 +150,7 @@ export default class Options extends AutocompleteBase {
       // add parsedArgs
       // TO-DO: how to handle variableArgs?
       argsIndex += 1;
-      // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
       if (argsIndex < Object.keys(args).length) {
-        // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
         this.parsedArgs[Object.keys(args)[argsIndex]] = wild;
       }
 
