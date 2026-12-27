@@ -5,7 +5,7 @@ based on [oclif/plugin-autocomplete](https://github.com/oclif/plugin-autocomplet
 
 [![sfdx](https://img.shields.io/badge/cli-sfdx-brightgreen.svg)](https://developer.salesforce.com/tools/sfdxcli)
 [![Version](https://img.shields.io/npm/v/sfdx-autocmplt.svg)](https://npmjs.org/package/sfdx-autocmplt)
-[![test-and-release](https://github.com/jayree/sfdx-autocomplete-plugin/actions/workflows/release.yml/badge.svg)](https://github.com/jayree/sfdx-autocomplete-plugin/actions/workflows/release.yml)
+[![tests](https://github.com/jayree/sfdx-autocomplete-plugin/actions/workflows/test.yml/badge.svg)](https://github.com/jayree/sfdx-autocomplete-plugin/actions/workflows/test.yml)
 [![Downloads/week](https://img.shields.io/npm/dw/sfdx-autocmplt.svg)](https://npmjs.org/package/sfdx-autocmplt)
 [![License](https://img.shields.io/npm/l/sfdx-autocmplt.svg)](https://github.com/jayree/sfdx-autocomplete-plugin/blob/master/package.json)
 
