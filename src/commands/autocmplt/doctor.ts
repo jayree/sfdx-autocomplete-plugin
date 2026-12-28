@@ -65,9 +65,9 @@ export default class Doctor extends AutocompleteBase {
     // check shell shim source env var
     // i.e. BIN_AC_<shell>_SETUP_PATH
     const shellProfilePath = join(process.env.HOME ?? '', shell === 'zsh' ? '.zshrc' : '.bashrc');
-    const shellProfile = fs.readFileSync(shellProfilePath);
+    const shellProfile = fs.existsSync(shellProfilePath) ? fs.readFileSync(shellProfilePath, 'utf8') : '';
     const regex = /AC_\w+_SETUP_PATH/;
-    const shimVlaue = regex.exec(shellProfile.toString()) ? 'present' : 'missing';
+    const shimVlaue = regex.test(shellProfile) ? 'present' : 'missing';
     data.push({
       name: `~/${shell === 'zsh' ? '.zshrc' : '.bashrc'} shimmed`,
       value: shimVlaue,
