@@ -1,3 +1,10 @@
+## [2.9.180](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.179...2.9.180) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([#1332](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1332)) ([e4f1fe6](https://github.com/jayree/sfdx-autocomplete-plugin/commit/e4f1fe626fe19dd1253142b25b9e6be7f4a987e7))
+
 ## [2.9.179](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.178...2.9.179) (2026-12-28)
 
 
