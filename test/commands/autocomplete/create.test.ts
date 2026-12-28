@@ -188,6 +188,11 @@ compinit;
       process.env = oldEnv;
     });
 
+    it('#genCmdWithDescription', () => {
+      const command = { ...cacheBuildFlagsTest, id: 'foo:a\\b:c', description: 'first line\nsecond line' };
+      expect(cmd.genCmdWithDescription(command)).to.eq('"foo\\:a\\\\b\\:c":"first line"');
+    });
+
     it('#genZshAllCmdsListSetter', () => {
       const cmdsWithDesc = ['"foo\\:alpha":"foo:alpha description"', '"foo\\:beta":"foo:beta description"'];
       expect(cmd.genZshAllCmdsListSetter(cmdsWithDesc)).to.eq(`
