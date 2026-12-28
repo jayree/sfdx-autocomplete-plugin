@@ -4,6 +4,7 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+      # the repositories update on different days, because they share the same runners
       day: 'sunday'
       time: '22:00'
       timezone: 'Europe/Berlin'
@@ -17,7 +18,7 @@ updates:
         - 'isomorphic-git'
     labels:
       - 'dependencies'
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 5
     groups:
       # one pull request for all minor and patch updates of development dependencies
       dev-dependencies:
@@ -42,7 +43,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      day: 'saturday'
+      # same day as the npm updates
+      day: 'sunday'
       time: '22:00'
       timezone: 'Europe/Berlin'
     # 'chore' does not trigger a release
