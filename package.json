@@ -34,7 +34,7 @@
     "is-ci": "^4.1.0",
     "oclif": "^6.0.15",
     "patch-package": "^8.0.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "pretty-quick": "^4.2.2",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
