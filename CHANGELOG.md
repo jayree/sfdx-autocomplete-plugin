@@ -1,3 +1,10 @@
+## [2.9.177](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.176...2.9.177) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @oclif/core to 5 and @salesforce/sf-plugins-core to 13 ([#1354](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1354)) ([f3c44d0](https://github.com/jayree/sfdx-autocomplete-plugin/commit/f3c44d03fd8b49591116e8247f2fbade7e40743c))
+
 ## [2.9.176](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.175...2.9.176) (2026-12-27)
 
 
