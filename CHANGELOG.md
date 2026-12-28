@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/jayree/sfdx-autocomplete-plugin/compare/3.0.0...3.0.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* escape backslashes in command ids ([#1361](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1361)) ([8d5d797](https://github.com/jayree/sfdx-autocomplete-plugin/commit/8d5d797ec0d640c4a7c0fa149f49a0cd8b470f7c))
+
 ## [3.0.0](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.182...3.0.0) (2026-12-28)
 
 
