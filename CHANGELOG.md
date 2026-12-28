@@ -1,3 +1,10 @@
+## [2.9.178](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.177...2.9.178) (2026-12-28)
+
+
+### Bug Fixes
+
+* let doctor run without a shell profile ([#1355](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1355)) ([7a32394](https://github.com/jayree/sfdx-autocomplete-plugin/commit/7a323948220f24b45dc1825925817988eeedf5da))
+
 ## [2.9.177](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.176...2.9.177) (2026-12-28)
 
 
