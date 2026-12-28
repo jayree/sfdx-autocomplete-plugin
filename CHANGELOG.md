@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/jayree/sfdx-autocomplete-plugin/compare/3.0.1...3.0.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump tslib from 2.8.1 to 2.9.1 ([#1314](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1314)) ([8ed679d](https://github.com/jayree/sfdx-autocomplete-plugin/commit/8ed679db2d07a13ffa0f1f12bae0499f328e06d4))
+
 ## [3.0.1](https://github.com/jayree/sfdx-autocomplete-plugin/compare/3.0.0...3.0.1) (2026-12-28)
 
 
