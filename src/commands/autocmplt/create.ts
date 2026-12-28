@@ -304,7 +304,7 @@ bindkey "^I" expand-or-complete-with-dots`;
       const text = command.description.split('\n')[0];
       description = `:"${text}"`;
     }
-    return `"${command.id.replace(/:/g, '\\:')}"${description}`;
+    return `"${command.id.replace(/[\\:]/g, '\\$&')}"${description}`;
   }
 
   public genZshCmdFlagsSetter(command: Command.Cached): string {
