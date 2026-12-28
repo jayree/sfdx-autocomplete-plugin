@@ -1,3 +1,10 @@
+## [2.9.181](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.180...2.9.181) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#1342](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1342)) ([2b63845](https://github.com/jayree/sfdx-autocomplete-plugin/commit/2b63845ebba0fbf17d8042c6cb7e8d7fe0409987))
+
 ## [2.9.180](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.179...2.9.180) (2026-12-28)
 
 
