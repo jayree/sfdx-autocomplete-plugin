@@ -1,3 +1,16 @@
+## [3.0.0](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.182...3.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* raises minimum Node.js to >=22.0.0
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+
+### Features
+
+* require Node.js >=22.0.0 ([#1360](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1360)) ([e28c6aa](https://github.com/jayree/sfdx-autocomplete-plugin/commit/e28c6aa4fd14b41886ff4a82a72982e9357c3b65))
+
 ## [2.9.182](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.181...2.9.182) (2026-12-28)
 
 
