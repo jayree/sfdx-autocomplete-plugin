@@ -1491,19 +1491,19 @@
     wrap-ansi "^7.0.0"
     wsl-utils "^0.4.0"
 
-"@oclif/plugin-command-snapshot@^6.0.7":
-  version "6.0.7"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-command-snapshot/-/plugin-command-snapshot-6.0.7.tgz#cb9571437b849fb26557df83aad7989add8b5211"
-  integrity sha512-rb18M0LU37T7q3NvnivzXq2W59UybX/5E1/pYlkADdKmfNpvqxmyibIL+M3YbC6jz8FBFHkv2qfBosKqUiKHmA==
+"@oclif/plugin-command-snapshot@^6.0.19":
+  version "6.0.19"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-command-snapshot/-/plugin-command-snapshot-6.0.19.tgz#2c221c46acd7747b57c8ac4fa99aa403ed35ae6c"
+  integrity sha512-pLLjYcKXdBBZrIIsmqi1Ob0LFZH5boYkWvtwXztXh/ZXqMb6merYYZHnIH3YzJSIeMe0V9hhU3HzNHciHNGkYA==
   dependencies:
-    "@oclif/core" "^5.1.9"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
     globby "^14.1.0"
     just-diff "^5.2.0"
     lodash.difference "^4.5.0"
     lodash.get "^4.4.2"
     lodash.sortby "^4.7.0"
-    semver "^7.8.5"
+    semver "^7.8.6"
     ts-json-schema-generator "^2.9.0"
 
 "@oclif/plugin-help@^7.0.16", "@oclif/plugin-help@^7.0.4":
