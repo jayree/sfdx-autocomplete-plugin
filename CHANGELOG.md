@@ -1,3 +1,10 @@
+## [2.9.179](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.178...2.9.179) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump brace-expansion from 1.1.11 to 1.1.22 ([#1352](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1352)) ([066a8ea](https://github.com/jayree/sfdx-autocomplete-plugin/commit/066a8ea8dca706096cbcee47035223115ee16c36))
+
 ## [2.9.178](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.177...2.9.178) (2026-12-28)
 
 
