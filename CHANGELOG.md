@@ -1,3 +1,10 @@
+## [2.9.182](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.181...2.9.182) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#1349](https://github.com/jayree/sfdx-autocomplete-plugin/issues/1349)) ([fc79303](https://github.com/jayree/sfdx-autocomplete-plugin/commit/fc793034699a4f4a98d6bb02e6aa30955bd38452))
+
 ## [2.9.181](https://github.com/jayree/sfdx-autocomplete-plugin/compare/2.9.180...2.9.181) (2026-12-28)
 
 
